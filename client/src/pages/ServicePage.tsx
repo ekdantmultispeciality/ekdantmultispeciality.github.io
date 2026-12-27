@@ -48,13 +48,16 @@ const ServicePage = () => {
         <p className="text-gray-600 md:text-lg mb-8">{service.description}</p>
 
         {service.image && (
-          <img
-            src={service.image}
-            alt={`${service.title} at Ekdant, Navi Mumbai`}
-            // React 18 only passes the lowercase name through to the browser
-            {...{ fetchpriority: "high" }}
-            className="max-w-full max-h-96 w-auto mx-auto rounded-xl mb-8"
-          />
+          // Fixed height, so the text below does not move when the image loads
+          <div className="h-56 md:h-80 flex items-center justify-center mb-8">
+            <img
+              src={service.image}
+              alt={`${service.title} at Ekdant, Navi Mumbai`}
+              // React 18 only passes the lowercase name through to the browser
+              {...{ fetchpriority: "high" }}
+              className="max-w-full max-h-full rounded-xl"
+            />
+          </div>
         )}
 
         {service.detailedDescription.sections.map((section) => (

@@ -28,7 +28,12 @@ function buildPage(url) {
   let html = template.replace(/<title>.*?<\/title>/s, () => `<title>${escapedTitle}</title>`);
   html = html.replace(/\s*<meta name="description"[^>]*>/, "");
   html = replaceOnce(html, "<!--seo-tags-->", head);
-  return replaceOnce(html, '<div id="root"></div>', `<div id="root">${body}</div>`);
+  // The comments stop Cloudflare from scrambling the clinic's email address in the HTML
+  return replaceOnce(
+    html,
+    '<div id="root"></div>',
+    `<!--email_off--><div id="root">${body}</div><!--/email_off-->`,
+  );
 }
 
 for (const url of indexablePaths) {
