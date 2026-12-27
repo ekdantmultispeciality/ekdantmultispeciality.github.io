@@ -359,7 +359,7 @@ export const services = [
     title: "General Dentistry",
     slug: "general-dentistry",
     seoTitle: "Teeth Cleaning & Dental Check-up",
-    seoDescription: "Teeth cleaning, dental check-ups, fillings and tooth extraction in Sanpada, Navi Mumbai, close to Vashi and Juinagar. Book a visit at Ekdant.",
+    seoDescription: "Teeth cleaning from ₹1,000, dental check-ups, fillings and wisdom tooth removal in Sanpada, Navi Mumbai, close to Vashi and Juinagar.",
     description: "Comprehensive dental exams, cleanings, fillings, and preventive care to maintain your oral health.",
     image: "/images/services/general-dentistry.jpg",
     detailedDescription: {
@@ -452,7 +452,7 @@ export const services = [
     title: "Restorative and Root Canal Treatment",
     slug: "root-canal-treatment",
     seoTitle: "Root Canal Treatment",
-    seoDescription: "Root canal treatment, fillings, crowns, bridges and dentures in Sanpada, Navi Mumbai. Relieve tooth pain and save your natural teeth at Ekdant.",
+    seoDescription: "Root canal treatment in Sanpada, Navi Mumbai, from ₹7,000 per tooth. Fillings, crowns, bridges and dentures too, to save or replace your teeth.",
     description: "Expert restorative dental work like fillings, crowns, bridges, implants, and dentures. Root canal procedures to treat infected pulp, saving your natural teeth while relieving pain.",
     image: "/images/services/root-canal.jpg",
     detailedDescription: {
@@ -496,7 +496,7 @@ export const services = [
     title: "Dental Implants",
     slug: "dental-implants",
     seoTitle: "Dental Implants",
-    seoDescription: "Replace missing teeth with dental implants in Sanpada, Navi Mumbai. Learn about the procedure, healing time and benefits, and book at Ekdant.",
+    seoDescription: "Dental implants in Sanpada, Navi Mumbai, from ₹30,000 per implant. Learn about single and full mouth implants, the procedure and healing time.",
     description: "Permanent tooth replacement solutions that look, feel and function like natural teeth for a complete smile.",
     image: "/images/services/dental-implants.jpg",
     detailedDescription: {
@@ -543,7 +543,7 @@ export const services = [
     title: "Orthodontics",
     slug: "orthodontics",
     seoTitle: "Braces & Aligners",
-    seoDescription: "Braces and clear aligners in Sanpada, Navi Mumbai, to straighten teeth and correct bite problems. See how orthodontic treatment works at Ekdant.",
+    seoDescription: "Braces from ₹35,000 and Invisalign or clear aligners from ₹70,000 in Sanpada, Navi Mumbai. See how treatment works and book at Ekdant.",
     description: "Braces, aligners, and other orthodontic treatments to straighten teeth and correct bite problems.",
     image: "/images/services/orthodontics.jpg",
     detailedDescription: {

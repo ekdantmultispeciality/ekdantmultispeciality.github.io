@@ -4,8 +4,10 @@ import { Button } from "@/components/ui/button";
 import SectionLink from "@/components/shared/SectionLink";
 import NotFound from "@/pages/not-found";
 import FaqList from "@/components/shared/FaqList";
+import PriceTable from "@/components/shared/PriceTable";
 import { clinicInfo, services } from "@/lib/data";
 import { serviceFaqs } from "@/lib/faqs";
+import { servicePrices } from "@/lib/prices";
 import { serviceHeading } from "@/lib/seo";
 
 // Shows "Label: explanation" with the label in bold
@@ -26,6 +28,7 @@ const ServicePage = () => {
   if (!service) return <NotFound />;
 
   const faqs = serviceFaqs[service.slug];
+  const prices = servicePrices[service.slug];
   const otherServices = services.filter((item) => item.id !== service.id);
 
   return (
@@ -70,6 +73,13 @@ const ServicePage = () => {
             )}
           </section>
         ))}
+
+        {prices && (
+          <section className="mb-8">
+            <h2 className="font-heading text-xl md:text-2xl font-semibold text-primary mb-4">Price guide</h2>
+            <PriceTable prices={prices} />
+          </section>
+        )}
 
         {faqs && (
           <section className="mb-8">

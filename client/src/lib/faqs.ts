@@ -1,12 +1,14 @@
 // Questions patients search for, shown on the home page and on each service page.
 
+import { priceText } from "./prices";
+
 export interface Faq {
   question: string;
   answer: string;
 }
 
-const HOW_TO_ASK_ABOUT_COST =
-  "Call or WhatsApp +91 79001 39417 to ask about the cost for your case or to book a consultation.";
+const HOW_TO_GET_AN_ESTIMATE =
+  "We give you an estimate before treatment starts. Call or WhatsApp +91 79001 39417 to book a consultation.";
 
 export const homeFaqs: Faq[] = [
   {
@@ -35,12 +37,17 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "dental-implants": [
     {
       question: "How much does a dental implant cost in Navi Mumbai?",
-      answer: `The cost of dental implant treatment depends on how many teeth are missing, the implant system, the type of crown, and whether the jawbone needs extra treatment first. ${HOW_TO_ASK_ABOUT_COST}`,
+      answer: `A dental implant at Ekdant costs ${priceText.implant}. The total for dental implant treatment depends on how many teeth are missing, the implant system, the type of crown, and whether the jawbone needs extra treatment first. ${HOW_TO_GET_AN_ESTIMATE}`,
     },
     {
       question: "Who is the dental implant specialist at Ekdant?",
       answer:
         "Dr. Reshma Rathod, MDS, is a prosthodontist and implantologist. She checks your teeth, gums and jawbone to see whether implants suit you, and explains the other options if they do not.",
+    },
+    {
+      question: "Do you offer full mouth dental implants?",
+      answer:
+        "Yes. Full mouth dental implants replace all the teeth in one or both jaws. Several implants hold a fixed bridge or a denture, so you do not need one implant for every tooth. The total cost depends on the number of implants and the type of teeth fixed to them, and we give you an estimate before treatment starts.",
     },
     {
       question: "What are the options for replacing a missing tooth?",
@@ -51,12 +58,12 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "root-canal-treatment": [
     {
       question: "How much does root canal treatment cost in Navi Mumbai?",
-      answer: `The cost depends on which tooth needs treatment, how many canals it has, whether it was treated before, and whether it needs a crown afterwards. ${HOW_TO_ASK_ABOUT_COST}`,
+      answer: `Root canal treatment at Ekdant costs ${priceText.rootCanal}. The exact cost depends on which tooth needs treatment, how many canals it has, whether it was treated before, and whether it needs a crown afterwards. ${HOW_TO_GET_AN_ESTIMATE}`,
     },
     {
       question: "How much does a dental crown cost?",
       answer:
-        "The cost of a dental crown depends mainly on its material, such as metal, porcelain fused to metal, or zirconia, and on the position of the tooth. Ask your dentist to compare the choices and their prices with you.",
+        `A dental crown at Ekdant costs ${priceText.crown}. The price depends mainly on the material, such as metal, porcelain fused to metal, or zirconia, and on the position of the tooth.`,
     },
     {
       question: "Do I need a crown after a root canal?",
@@ -67,7 +74,16 @@ export const serviceFaqs: Record<string, Faq[]> = {
   orthodontics: [
     {
       question: "How much do braces cost in Navi Mumbai?",
-      answer: `The cost depends on the type of braces or aligners, how much the teeth need to move, and how long treatment takes. ${HOW_TO_ASK_ABOUT_COST}`,
+      answer: `Braces at Ekdant cost ${priceText.braces}. The exact cost depends on the type of braces, how much the teeth need to move, and how long treatment takes. ${HOW_TO_GET_AN_ESTIMATE}`,
+    },
+    {
+      question: "How much does Invisalign cost in Navi Mumbai?",
+      answer: `Invisalign or other clear aligners at Ekdant cost ${priceText.aligners}. Simple cases need fewer aligners and cost less than complex ones. ${HOW_TO_GET_AN_ESTIMATE}`,
+    },
+    {
+      question: "Do you offer metal braces?",
+      answer:
+        "Yes. Metal braces use small brackets fixed to the teeth and joined by a wire, which the orthodontist adjusts at regular visits. We also offer Invisalign and clear aligners.",
     },
     {
       question: "Are braces or clear aligners better?",
@@ -95,7 +111,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "general-dentistry": [
     {
       question: "What are the charges for teeth cleaning in Navi Mumbai?",
-      answer: `Teeth cleaning charges depend on how much tartar there is and whether your gums need treatment too. ${HOW_TO_ASK_ABOUT_COST} Our clinic in Sanpada is close to Vashi and Juinagar.`,
+      answer: `Teeth cleaning at Ekdant costs ${priceText.cleaning}. The charges depend on how much tartar there is and whether your gums need treatment too. ${HOW_TO_GET_AN_ESTIMATE} Our clinic in Sanpada is close to Vashi and Juinagar.`,
     },
     {
       question: "How often do I need a dental check-up and cleaning?",
@@ -108,6 +124,11 @@ export const serviceFaqs: Record<string, Faq[]> = {
         "No. Professional cleaning removes plaque and hardened tartar, not enamel. Your teeth may feel sensitive for a few days afterwards, which usually settles by itself.",
     },
     {
+      question: "Do you offer wisdom tooth removal?",
+      answer:
+        "Yes. A wisdom tooth may need removal if it is stuck under the gum, painful, infected, decayed or harming the tooth next to it. Your dentist checks its position first, usually with an X-ray. Dr. Vishal Patil, MDS, is the oral surgeon on our team.",
+    },
+    {
       question: "When does a tooth need extraction?",
       answer:
         "Tooth extraction is usually a last choice, for a tooth that is too decayed, broken, loose or infected to save. Your dentist will first check whether a filling, crown or root canal can save it.",
@@ -116,7 +137,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "aesthetic-dentistry": [
     {
       question: "How much does teeth whitening cost in Navi Mumbai?",
-      answer: `The cost depends on the whitening method, how stained the teeth are, and whether they need cleaning or fillings first. ${HOW_TO_ASK_ABOUT_COST}`,
+      answer: `Teeth whitening at Ekdant costs ${priceText.whitening}. The exact cost depends on the whitening method, how stained the teeth are, and whether they need cleaning or fillings first. ${HOW_TO_GET_AN_ESTIMATE}`,
     },
     {
       question: "What can a cosmetic dentist do for my smile?",
