@@ -3,13 +3,14 @@ export const clinicInfo = {
   name: "Ekdant Multi Speciality & Implant Center",
   tagline: "Complete Dental & Medical Care Under One Roof",
   established: 2021,
-  yearsOfExperience: new Date().getFullYear() - 2021,
+  yearsOfExperience: new Date().getFullYear() - 2019, // Dr. Reshma, in practice since 2019
   patientCount: "3000+",
   googleRating: 4.9,
   googleReviewCount: 200,
-  googleBusinessUrl: "https://g.page/ekdant-multi-speciality-implant-center",
+  googleBusinessUrl: "https://maps.app.goo.gl/MU9LSo9QWiByTVWMA",
   whatsappNumber: "+917900139417",
   phoneNumber: "+917900139417",
+  email: "ekdantsanpada@gmail.com",
   emergencyAvailable: true,
 };
 
@@ -87,7 +88,7 @@ export const googleReviews = [
 // Trust indicators for display
 export const trustIndicators = [
   { id: 1, icon: "star", value: "4.9", label: "Google Rating", subtext: "200+ Reviews" },
-  { id: 2, icon: "calendar", value: "7+", label: "Years Experience", subtext: "Since 2021" },
+  { id: 2, icon: "calendar", value: "7+", label: "Years in Practice", subtext: "Dr. Reshma, since 2019" },
   { id: 3, icon: "users", value: "3000+", label: "Happy Patients", subtext: "And counting" },
   { id: 4, icon: "award", value: "10+", label: "Specialists", subtext: "Expert team" },
 ];
@@ -951,7 +952,7 @@ export const contactInfo = [
     icon: "fas fa-map-marker-alt text-2xl",
     action: {
       text: "Get Directions",
-      url: "https://www.google.com/maps/search/?api=1&query=Ekdant+Multi+Speciality+and+Implant+Center+Gami+Terra+Sector+6+Sanpada+Navi+Mumbai"
+      url: "https://maps.app.goo.gl/MU9LSo9QWiByTVWMA"
     }
   },
   {
@@ -967,11 +968,11 @@ export const contactInfo = [
   {
     id: 3,
     title: "Email",
-    content: ["info@ekdantclinic.com", "appointments@ekdantclinic.com"],
+    content: ["ekdantsanpada@gmail.com"],
     icon: "fas fa-envelope text-2xl",
     action: {
       text: "Email Us",
-      url: "mailto:info@ekdantclinic.com"
+      url: "mailto:ekdantsanpada@gmail.com"
     }
   }
 ];

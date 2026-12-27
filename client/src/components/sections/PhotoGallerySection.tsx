@@ -141,7 +141,7 @@ const PhotoGallerySection = () => {
 
         <div className="text-center mt-10">
           <a 
-            href="https://g.page/ekdant-multi-speciality-implant-center" 
+            href="https://maps.app.goo.gl/MU9LSo9QWiByTVWMA" 
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary hover:bg-primary/90 text-white font-medium px-6 py-3 rounded-md transition-all duration-300"

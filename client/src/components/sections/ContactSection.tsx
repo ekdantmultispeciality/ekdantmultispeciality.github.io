@@ -48,7 +48,7 @@ const ContactSection = () => {
         <div className="mb-8">
           <div className="flex flex-col md:flex-row gap-4 items-center justify-center">
             <a 
-              href="https://g.page/ekdant-multi-speciality-implant-center" 
+              href="https://maps.app.goo.gl/MU9LSo9QWiByTVWMA" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-white text-gray-800 hover:bg-gray-100 transition-colors font-medium py-2 px-4 rounded-md shadow-sm border flex items-center gap-2 w-full md:w-auto text-center justify-center"
@@ -62,7 +62,7 @@ const ContactSection = () => {
               Visit Our Google Business Page
             </a>
             <a 
-              href="https://www.google.com/maps/dir/?api=1&destination=Gami+Terra+Sector+6+Sanpada+Navi+Mumbai" 
+              href="https://maps.app.goo.gl/MU9LSo9QWiByTVWMA" 
               target="_blank" 
               rel="noopener noreferrer"
               className="bg-primary text-white hover:bg-primary/90 transition-colors font-medium py-2 px-4 rounded-md shadow-sm border flex items-center gap-2 w-full md:w-auto text-center justify-center"
@@ -107,7 +107,7 @@ const ContactSection = () => {
                   Sector-6, Sanpada, Navi Mumbai - 400 705<br />
                   <div className="flex gap-2 mt-2">
                     <a 
-                      href="https://www.google.com/maps/dir/?api=1&destination=Gami+Terra+Sector+6+Sanpada+Navi+Mumbai" 
+                      href="https://maps.app.goo.gl/MU9LSo9QWiByTVWMA" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-primary hover:underline text-sm font-medium"
@@ -116,7 +116,7 @@ const ContactSection = () => {
                     </a>
                     <span className="text-gray-400">|</span>
                     <a 
-                      href="https://g.page/ekdant-multi-speciality-implant-center" 
+                      href="https://maps.app.goo.gl/MU9LSo9QWiByTVWMA" 
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-primary hover:underline text-sm font-medium"

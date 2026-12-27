@@ -31,7 +31,7 @@ const clinicSchema = {
   logo: absolute("/images/brand/logo-ekdant-new.jpg"),
   image: absolute(DEFAULT_IMAGE),
   telephone: clinicInfo.phoneNumber,
-  email: "info@ekdantclinic.com",
+  email: clinicInfo.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Office No 8 and 9, 1st Floor, Gami Terra, Sector-6, Sanpada",
@@ -41,25 +41,15 @@ const clinicSchema = {
     addressCountry: "IN",
   },
   areaServed: ["Sanpada", "Vashi", "Juinagar", "Nerul", "Navi Mumbai"],
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      opens: "09:00",
-      closes: "21:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: "Sunday",
-      opens: "10:00",
-      closes: "14:00",
-    },
-  ],
-  sameAs: [
-    clinicInfo.googleBusinessUrl,
-    "https://www.facebook.com/ekdantclinic",
-    "https://www.instagram.com/ekdantmultispecialitysanpada/",
-  ],
+  geo: { "@type": "GeoCoordinates", latitude: 19.0608842, longitude: 73.0151753 },
+  hasMap: clinicInfo.googleBusinessUrl,
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "09:00",
+    closes: "21:00",
+  },
+  sameAs: ["https://www.instagram.com/ekdantmultispecialitysanpada/"],
   employee: {
     "@type": "Person",
     name: "Dr. Reshma Rathod",
@@ -100,7 +90,7 @@ const pages: Record<string, PageSeo> = {
   "/": page("/", {
     title: "Dentist in Sanpada, Navi Mumbai | Ekdant Dental Clinic",
     description:
-      "Dental clinic in Sanpada, close to Vashi, Juinagar and Nerul, led by Dr. Reshma Rathod. Dental implants, root canal, braces and more. Open on Sundays too.",
+      "Dental clinic in Sanpada, close to Vashi, Juinagar and Nerul, led by Dr. Reshma Rathod. Dental implants, root canal, braces and more. Open 9 to 9 daily.",
     jsonLd: [clinicSchema],
   }),
   "/services/": page("/services/", {

@@ -190,13 +190,12 @@ const Footer = () => {
               </li>
               <li className="flex items-center">
                 <FaEnvelope className="mr-2 md:mr-3 text-primary text-base md:text-lg flex-shrink-0" />
-                <span className="text-gray-400 text-sm md:text-base">info@ekdantclinic.com</span>
+                <a href="mailto:ekdantsanpada@gmail.com" className="text-gray-400 hover:text-primary text-sm md:text-base break-all">ekdantsanpada@gmail.com</a>
               </li>
               <li className="flex items-start">
                 <FaClock className="mt-1 mr-2 md:mr-3 text-primary text-base md:text-lg flex-shrink-0" />
                 <div className="text-gray-400 text-sm md:text-base">
-                  <p>Mon-Sat: 9AM - 9PM</p>
-                  <p>Sun: 10AM - 2PM</p>
+                  <p>Open every day: 9AM - 9PM</p>
                 </div>
               </li>
             </ul>

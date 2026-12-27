@@ -61,12 +61,11 @@ const AppointmentSection = () => {
               <div className="flex items-center gap-3 text-white/90">
                 <Clock className="h-5 w-5 text-cyan-300 flex-shrink-0" />
                 <div>
-                  <span className="font-medium">Mon-Sat:</span> 9:00 AM - 9:00 PM |{" "}
-                  <span className="font-medium">Sun:</span> 10:00 AM - 2:00 PM
+                  <span className="font-medium">Open every day:</span> 9:00 AM - 9:00 PM
                 </div>
               </div>
               <a 
-                href="https://www.google.com/maps/dir/?api=1&destination=Gami+Terra+Sector+6+Sanpada+Navi+Mumbai"
+                href={clinicInfo.googleBusinessUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-start gap-3 text-white/90 hover:text-white transition-colors group"

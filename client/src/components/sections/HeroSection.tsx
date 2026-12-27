@@ -105,7 +105,7 @@ const HeroSection = () => {
                       {leadDoctor.title}
                     </p>
                     <p className="text-white/70 text-sm leading-relaxed">
-                      Lead Prosthodontist & Implantologist with 10+ years of experience
+                      Lead Prosthodontist & Implantologist, in dentistry since 2016 and in practice since 2019
                     </p>
                   </div>
                 </div>

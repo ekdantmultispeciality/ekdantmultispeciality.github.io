@@ -5,8 +5,8 @@ export interface Faq {
   answer: string;
 }
 
-const HOW_TO_GET_AN_ESTIMATE =
-  "Call or WhatsApp +91 79001 39417 to book a consultation, and we will give you an estimate for your treatment before it starts.";
+const HOW_TO_ASK_ABOUT_COST =
+  "Call or WhatsApp +91 79001 39417 to ask about the cost for your case or to book a consultation.";
 
 export const homeFaqs: Faq[] = [
   {
@@ -17,7 +17,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "Is the dental clinic open on Sunday?",
     answer:
-      "Yes. We are open on Sunday from 10 AM to 2 PM, and from Monday to Saturday from 9 AM to 9 PM. Please book ahead so that the right doctor is available for you.",
+      "Yes. We are open every day, including Sunday, from 9 AM to 9 PM. Please book ahead so that the right doctor is available for you.",
   },
   {
     question: "Who is the main dentist?",
@@ -35,7 +35,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "dental-implants": [
     {
       question: "How much does a dental implant cost in Navi Mumbai?",
-      answer: `The cost of dental implant treatment depends on how many teeth are missing, the implant system, the type of crown, and whether the jawbone needs extra treatment first. ${HOW_TO_GET_AN_ESTIMATE}`,
+      answer: `The cost of dental implant treatment depends on how many teeth are missing, the implant system, the type of crown, and whether the jawbone needs extra treatment first. ${HOW_TO_ASK_ABOUT_COST}`,
     },
     {
       question: "Who is the dental implant specialist at Ekdant?",
@@ -51,12 +51,12 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "root-canal-treatment": [
     {
       question: "How much does root canal treatment cost in Navi Mumbai?",
-      answer: `The cost depends on which tooth needs treatment, how many canals it has, whether it was treated before, and whether it needs a crown afterwards. ${HOW_TO_GET_AN_ESTIMATE}`,
+      answer: `The cost depends on which tooth needs treatment, how many canals it has, whether it was treated before, and whether it needs a crown afterwards. ${HOW_TO_ASK_ABOUT_COST}`,
     },
     {
       question: "How much does a dental crown cost?",
       answer:
-        "The cost of a dental crown depends mainly on its material, such as metal, porcelain fused to metal, or zirconia, and on the position of the tooth. We explain the choices and their prices before you decide.",
+        "The cost of a dental crown depends mainly on its material, such as metal, porcelain fused to metal, or zirconia, and on the position of the tooth. Ask your dentist to compare the choices and their prices with you.",
     },
     {
       question: "Do I need a crown after a root canal?",
@@ -67,7 +67,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   orthodontics: [
     {
       question: "How much do braces cost in Navi Mumbai?",
-      answer: `The cost depends on the type of braces or aligners, how much the teeth need to move, and how long treatment takes. ${HOW_TO_GET_AN_ESTIMATE}`,
+      answer: `The cost depends on the type of braces or aligners, how much the teeth need to move, and how long treatment takes. ${HOW_TO_ASK_ABOUT_COST}`,
     },
     {
       question: "Are braces or clear aligners better?",
@@ -95,7 +95,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "general-dentistry": [
     {
       question: "What are the charges for teeth cleaning in Navi Mumbai?",
-      answer: `Teeth cleaning charges depend on how much tartar there is and whether your gums need treatment too. ${HOW_TO_GET_AN_ESTIMATE} Our clinic in Sanpada is close to Vashi and Juinagar.`,
+      answer: `Teeth cleaning charges depend on how much tartar there is and whether your gums need treatment too. ${HOW_TO_ASK_ABOUT_COST} Our clinic in Sanpada is close to Vashi and Juinagar.`,
     },
     {
       question: "How often do I need a dental check-up and cleaning?",
@@ -116,7 +116,7 @@ export const serviceFaqs: Record<string, Faq[]> = {
   "aesthetic-dentistry": [
     {
       question: "How much does teeth whitening cost in Navi Mumbai?",
-      answer: `The cost depends on the whitening method, how stained the teeth are, and whether they need cleaning or fillings first. ${HOW_TO_GET_AN_ESTIMATE}`,
+      answer: `The cost depends on the whitening method, how stained the teeth are, and whether they need cleaning or fillings first. ${HOW_TO_ASK_ABOUT_COST}`,
     },
     {
       question: "What can a cosmetic dentist do for my smile?",

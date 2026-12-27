@@ -95,7 +95,7 @@ const DoctorShowcase = () => {
                   </div>
                   <div className="flex items-center gap-2 text-gray-600 text-sm justify-center md:justify-start">
                     <Award className="h-4 w-4 text-primary flex-shrink-0" />
-                    <span>7+ Years Experience</span>
+                    <span>MDS training from 2016, in practice since 2019</span>
                   </div>
                   <div className="flex items-center gap-2 text-gray-600 text-sm justify-center md:justify-start">
                     <Star className="h-4 w-4 text-yellow-500 fill-yellow-500 flex-shrink-0" />
