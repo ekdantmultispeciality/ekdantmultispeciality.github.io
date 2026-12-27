@@ -3,6 +3,7 @@ import TrustBar from "@/components/sections/TrustBar";
 import ServicesSection from "@/components/sections/ServicesSection";
 import DoctorShowcase from "@/components/sections/DoctorShowcase";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import FaqSection from "@/components/sections/FaqSection";
 import AppointmentSection from "@/components/sections/AppointmentSection";
 
 const HomePage = () => {
@@ -23,7 +24,10 @@ const HomePage = () => {
       {/* 5. Testimonials - Google Reviews style */}
       <TestimonialsSection />
       
-      {/* 6. Appointment - Simplified form, WhatsApp CTA (page ends here) */}
+      {/* 6. FAQs - location, nearby areas, Sunday hours */}
+      <FaqSection />
+      
+      {/* 7. Appointment - Simplified form, WhatsApp CTA (page ends here) */}
       <AppointmentSection />
     </>
   );

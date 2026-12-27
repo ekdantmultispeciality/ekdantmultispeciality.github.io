@@ -18,17 +18,12 @@ const GoogleReviewCard = ({ review }: GoogleReviewCardProps) => {
     <div className="bg-white rounded-xl border border-gray-200 p-5 shadow-sm hover:shadow-md transition-shadow h-full flex flex-col">
       {/* Header */}
       <div className="flex items-start gap-3 mb-3">
-        {/* Profile Image */}
-        <div className="w-10 h-10 rounded-full overflow-hidden bg-gray-200 flex-shrink-0">
-          <img
-            src={review.profileImage}
-            alt={review.name}
-            loading="lazy"
-            className="w-full h-full object-cover"
-            onError={(e) => {
-              e.currentTarget.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(review.name)}&background=random`;
-            }}
-          />
+        {/* Initial, as Google shows for reviewers without a photo */}
+        <div
+          aria-hidden="true"
+          className="w-10 h-10 rounded-full bg-primary/10 text-primary font-semibold flex items-center justify-center flex-shrink-0"
+        >
+          {review.name.replace(/^Dr\.\s*/, "").charAt(0)}
         </div>
 
         {/* Name and Rating */}

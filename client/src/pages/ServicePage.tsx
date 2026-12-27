@@ -3,7 +3,10 @@ import { ChevronRight, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import SectionLink from "@/components/shared/SectionLink";
 import NotFound from "@/pages/not-found";
+import FaqList from "@/components/shared/FaqList";
 import { clinicInfo, services } from "@/lib/data";
+import { serviceFaqs } from "@/lib/faqs";
+import { serviceHeading } from "@/lib/seo";
 
 // Shows "Label: explanation" with the label in bold
 const ContentItem = ({ text }: { text: string }) => {
@@ -22,6 +25,7 @@ const ServicePage = () => {
 
   if (!service) return <NotFound />;
 
+  const faqs = serviceFaqs[service.slug];
   const otherServices = services.filter((item) => item.id !== service.id);
 
   return (
@@ -36,7 +40,7 @@ const ServicePage = () => {
         </nav>
 
         <h1 className="font-heading text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-          {service.title} in Sanpada, Navi Mumbai
+          {serviceHeading(service)}
         </h1>
         <p className="text-gray-600 md:text-lg mb-8">{service.description}</p>
 
@@ -44,6 +48,8 @@ const ServicePage = () => {
           <img
             src={service.image}
             alt={`${service.title} at Ekdant, Navi Mumbai`}
+            // React 18 only passes the lowercase name through to the browser
+            {...{ fetchpriority: "high" }}
             className="max-w-full max-h-96 w-auto mx-auto rounded-xl mb-8"
           />
         )}
@@ -64,6 +70,13 @@ const ServicePage = () => {
             )}
           </section>
         ))}
+
+        {faqs && (
+          <section className="mb-8">
+            <h2 className="font-heading text-xl md:text-2xl font-semibold text-primary mb-4">Common questions</h2>
+            <FaqList faqs={faqs} />
+          </section>
+        )}
 
         <div className="bg-primary/5 rounded-lg p-6 text-center my-10">
           <h2 className="text-xl font-semibold mb-2">Book a visit at our Sanpada clinic</h2>

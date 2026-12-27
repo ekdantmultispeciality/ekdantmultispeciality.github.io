@@ -40,7 +40,7 @@ const clinicSchema = {
     postalCode: "400705",
     addressCountry: "IN",
   },
-  areaServed: ["Sanpada", "Navi Mumbai"],
+  areaServed: ["Sanpada", "Vashi", "Juinagar", "Nerul", "Navi Mumbai"],
   openingHoursSpecification: [
     {
       "@type": "OpeningHoursSpecification",
@@ -79,6 +79,15 @@ const breadcrumbs = (...items: [name: string, path: string][]) => ({
   })),
 });
 
+// Leaves the clinic name off when it would make the title too long for search results
+const serviceTitle = (heading: string) => {
+  const withName = `${heading} | Ekdant`;
+  return withName.length <= 62 ? withName : heading;
+};
+
+export const serviceHeading = (service: { seoTitle: string }) =>
+  `${service.seoTitle} in Sanpada, Navi Mumbai`;
+
 const page = (path: string, seo: Partial<PageSeo> & Pick<PageSeo, "title" | "description">): PageSeo => ({
   canonical: absolute(path),
   type: "website",
@@ -89,9 +98,9 @@ const page = (path: string, seo: Partial<PageSeo> & Pick<PageSeo, "title" | "des
 
 const pages: Record<string, PageSeo> = {
   "/": page("/", {
-    title: "Ekdant Dental Clinic & Implant Center | Sanpada, Navi Mumbai",
+    title: "Dentist in Sanpada, Navi Mumbai | Ekdant Dental Clinic",
     description:
-      "Dental and medical clinic in Sanpada, Navi Mumbai, led by Dr. Reshma Rathod. Dental implants, root canal, braces, kids dentistry and more. Open 7 days.",
+      "Dental clinic in Sanpada, close to Vashi, Juinagar and Nerul, led by Dr. Reshma Rathod. Dental implants, root canal, braces and more. Open on Sundays too.",
     jsonLd: [clinicSchema],
   }),
   "/services/": page("/services/", {
@@ -117,7 +126,7 @@ const pages: Record<string, PageSeo> = {
 for (const service of services) {
   const path = `/services/${service.slug}/`;
   pages[path] = page(path, {
-    title: `${service.seoTitle} in Sanpada, Navi Mumbai | Ekdant`,
+    title: serviceTitle(serviceHeading(service)),
     description: service.seoDescription,
     image: service.image.startsWith("/") ? service.image : undefined,
     jsonLd: [

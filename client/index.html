@@ -5,19 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Ekdant Multi Speciality and Implant Center offers comprehensive dental care services with a team of experienced professionals dedicated to your oral health and wellbeing." />
     <link rel="icon" href="/images/brand/logo-ekdant.jpg" type="image/jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <!--seo-tags-->
     <title>Ekdant Multi Speciality and Implant Center | Sanpada, Navi Mumbai</title>
     <style>
-      :root {
-        --font-heading: 'Montserrat', sans-serif;
-        --font-body: 'Open Sans', sans-serif;
+      @font-face {
+        font-family: 'Montserrat';
+        src: url('/fonts/montserrat-latin-wght-normal.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: normal;
+        font-display: swap;
       }
 
-      body {
-        font-family: var(--font-body);
+      :root {
+        --font-heading: 'Montserrat', sans-serif;
       }
 
       h1, h2, h3, h4, h5, h6 {
