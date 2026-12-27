@@ -195,7 +195,8 @@ const Footer = () => {
               <li className="flex items-start">
                 <FaClock className="mt-1 mr-2 md:mr-3 text-primary text-base md:text-lg flex-shrink-0" />
                 <div className="text-gray-400 text-sm md:text-base">
-                  <p>Open every day: 9AM - 9PM</p>
+                  <p>Mon-Sat: 9AM - 9PM</p>
+                  <p>Sun: 9AM - 2PM</p>
                 </div>
               </li>
             </ul>

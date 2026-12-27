@@ -43,12 +43,20 @@ const clinicSchema = {
   areaServed: ["Sanpada", "Vashi", "Juinagar", "Nerul", "Navi Mumbai"],
   geo: { "@type": "GeoCoordinates", latitude: 19.0608842, longitude: 73.0151753 },
   hasMap: clinicInfo.googleBusinessUrl,
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    opens: "09:00",
-    closes: "21:00",
-  },
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: "09:00",
+      closes: "21:00",
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: "Sunday",
+      opens: "09:00",
+      closes: "14:00",
+    },
+  ],
   sameAs: ["https://www.instagram.com/ekdantmultispecialitysanpada/"],
   employee: {
     "@type": "Person",
@@ -90,7 +98,7 @@ const pages: Record<string, PageSeo> = {
   "/": page("/", {
     title: "Dentist in Sanpada, Navi Mumbai | Ekdant Dental Clinic",
     description:
-      "Dental clinic in Sanpada, close to Vashi, Juinagar and Nerul, led by Dr. Reshma Rathod. Dental implants, root canal, braces and more. Open 9 to 9 daily.",
+      "Dental clinic in Sanpada, close to Vashi, Juinagar and Nerul, led by Dr. Reshma Rathod. Dental implants, root canal, braces and more. Open on Sundays too.",
     jsonLd: [clinicSchema],
   }),
   "/services/": page("/services/", {

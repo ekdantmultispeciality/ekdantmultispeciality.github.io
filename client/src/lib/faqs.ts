@@ -19,7 +19,7 @@ export const homeFaqs: Faq[] = [
   {
     question: "Is the dental clinic open on Sunday?",
     answer:
-      "Yes. We are open every day, including Sunday, from 9 AM to 9 PM. Please book ahead so that the right doctor is available for you.",
+      "Yes. We are open on Sunday from 9 AM to 2 PM, and from Monday to Saturday from 9 AM to 9 PM. Please book ahead so that the right doctor is available for you.",
   },
   {
     question: "Who is the main dentist?",
