@@ -40,13 +40,13 @@ export const blogPosts: BlogPost[] = [
                <li>Repeat for the adjacent tooth and all teeth</li>
              </ol>
              <p>For those who find traditional flossing difficult, consider water flossers or floss picks as alternatives.</p>`,
-    imageUrl: "/images/blog/flossing-technique.jpg",
+    imageUrl: null,
     category: "oral-hygiene",
     tags: ["flossing", "oral hygiene", "gum health", "preventive care"],
     authorName: "Dr. Reshma Rathod",
     authorTitle: "MDS, BDS (Prosthodontist & Implantologist)",
-    publishedAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    publishedAt: "2025-05-20",
+    updatedAt: "2025-05-20",
     isPublished: true
   },
   {
@@ -71,13 +71,13 @@ export const blogPosts: BlogPost[] = [
              </ul>
              <p>At Ekdant Multi Speciality and Implant Center, we understand dental anxiety and prioritize creating a comfortable, stress-free environment. Our team is trained to work with anxious patients and can offer various accommodation options.</p>
              <p>Remember that modern dental care has advanced significantly, with many painless treatment options now available.</p>`,
-    imageUrl: "/images/blog/dental-anxiety.jpg",
+    imageUrl: null,
     category: "patient-education",
     tags: ["dental anxiety", "patient comfort", "mental health", "dental phobia"],
     authorName: "Dr. Sonali J Patil",
     authorTitle: "MDS, BDS (Prosthodontist)",
-    publishedAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    publishedAt: "2025-05-20",
+    updatedAt: "2025-05-20",
     isPublished: true
   },
   {
@@ -104,13 +104,13 @@ export const blogPosts: BlogPost[] = [
                <li>Treat dry mouth with sugar-free gum or lozenges</li>
              </ul>
              <p>At Ekdant Multi Speciality and Implant Center, our integrated approach to medical and dental care is especially beneficial for patients with diabetes. We coordinate with your diabetes management plan to ensure optimal oral health while supporting your overall health goals.</p>`,
-    imageUrl: "/images/blog/diabetes-oral-health.jpg",
+    imageUrl: "/images/services/glucometer.jpg",
     category: "medical-dental",
     tags: ["diabetes", "gum disease", "medical conditions", "preventive care"],
     authorName: "Dr. Sunil Pawar",
     authorTitle: "MBBS, DNB, FNB - Critical Care Medicine",
-    publishedAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    publishedAt: "2025-05-20",
+    updatedAt: "2025-05-20",
     isPublished: true
   },
   {
@@ -152,13 +152,13 @@ export const blogPosts: BlogPost[] = [
                <li>Schedule regular checkups with your healthcare provider</li>
              </ul>
              <p>At Ekdant Multi Speciality and Implant Center, Dr. Sunil Pawar provides comprehensive hypertension management with personalized treatment plans, regular monitoring, and lifestyle counseling to help you maintain healthy blood pressure levels and reduce cardiovascular risk.</p>`,
-    imageUrl: "/images/blog/hypertension-management.jpg",
+    imageUrl: "/images/services/hypertension.jpg",
     category: "health-wellness",
     tags: ["hypertension", "blood pressure", "cardiovascular health", "lifestyle modifications"],
     authorName: "Dr. Sunil Pawar",
     authorTitle: "MBBS, DNB, FNB - Critical Care Medicine",
-    publishedAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    publishedAt: "2025-11-20",
+    updatedAt: "2025-11-20",
     isPublished: true
   },
   {
@@ -217,13 +217,13 @@ export const blogPosts: BlogPost[] = [
                <li>Unexplained changes in blood sugar patterns</li>
              </ul>
              <p>At Ekdant Multi Speciality and Implant Center, we offer comprehensive diabetes management services including blood sugar monitoring, medication management, nutritional counseling, and lifestyle modification guidance. Dr. Sunil Pawar works closely with each patient to develop personalized strategies for optimal glucose control and overall health.</p>`,
-    imageUrl: "/images/blog/blood-sugar-control.jpg",
+    imageUrl: "/images/services/glucometer.jpg",
     category: "health-wellness",
     tags: ["diabetes", "blood sugar", "nutrition", "diet management", "preventive care"],
     authorName: "Dr. Sunil Pawar",
     authorTitle: "MBBS, DNB, FNB - Critical Care Medicine",
-    publishedAt: new Date().toISOString(),
-    updatedAt: new Date().toISOString(),
+    publishedAt: "2025-11-20",
+    updatedAt: "2025-11-20",
     isPublished: true
   }
 ];

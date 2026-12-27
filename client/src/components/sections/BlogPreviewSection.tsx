@@ -16,7 +16,8 @@ const BlogPreviewSection = () => {
     return date.toLocaleDateString('en-IN', { 
       day: 'numeric', 
       month: 'long', 
-      year: 'numeric' 
+      year: 'numeric',
+      timeZone: 'UTC'
     });
   };
 
@@ -36,7 +37,7 @@ const BlogPreviewSection = () => {
               <Card key={post.id} className="flex flex-col h-full">
                 <CardHeader>
                   <CardTitle className="line-clamp-2 hover:text-primary transition-colors">
-                    <Link href={`/blog/${post.slug}`}>
+                    <Link href={`/blog/${post.slug}/`}>
                       {post.title}
                     </Link>
                   </CardTitle>
@@ -50,7 +51,7 @@ const BlogPreviewSection = () => {
                 </CardContent>
                 <CardFooter className="pt-4">
                   <Button variant="outline" className="w-full" asChild>
-                    <Link href={`/blog/${post.slug}`}>
+                    <Link href={`/blog/${post.slug}/`}>
                       Read Article
                       <ChevronRight className="ml-2 h-4 w-4" />
                     </Link>
@@ -67,7 +68,7 @@ const BlogPreviewSection = () => {
 
         <div className="mt-12 text-center">
           <Button size="lg" asChild>
-            <Link href="/blog">
+            <Link href="/blog/">
               View All Dental Health Tips
               <ChevronRight className="ml-2 h-4 w-4" />
             </Link>

@@ -3,6 +3,7 @@ import { ChevronLeft, CalendarDays, User, Tag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { Badge } from "@/components/ui/badge";
+import SectionLink from "@/components/shared/SectionLink";
 import { getBlogPostBySlug, BlogPost } from "@/lib/blogData";
 
 // Categories and their display names
@@ -29,7 +30,8 @@ const BlogPostPage = () => {
     return date.toLocaleDateString('en-IN', { 
       day: 'numeric', 
       month: 'long', 
-      year: 'numeric' 
+      year: 'numeric',
+      timeZone: 'UTC'
     });
   };
 
@@ -40,7 +42,7 @@ const BlogPostPage = () => {
           <h1 className="text-2xl font-bold mb-4">Blog Post Not Found</h1>
           <p className="mb-6 text-gray-600">The blog post you're looking for doesn't exist.</p>
           <Button asChild>
-            <Link href="/blog">
+            <Link href="/blog/">
               <ChevronLeft className="mr-2 h-4 w-4" />
               Back to Blog
             </Link>
@@ -58,7 +60,7 @@ const BlogPostPage = () => {
         {/* Back button */}
         <div className="mb-8">
           <Button variant="ghost" asChild>
-            <Link href="/blog">
+            <Link href="/blog/">
               <ChevronLeft className="mr-2 h-4 w-4" />
               Back to Blog
             </Link>
@@ -126,7 +128,7 @@ const BlogPostPage = () => {
           <h3 className="text-xl font-semibold mb-2">Have questions about your dental health?</h3>
           <p className="mb-4">Our team at Ekdant Multi Speciality and Implant Center is here to help.</p>
           <Button asChild>
-            <Link href="/#appointment">Schedule an Appointment</Link>
+            <SectionLink section="book-appointment">Schedule an Appointment</SectionLink>
           </Button>
         </div>
       </div>

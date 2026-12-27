@@ -48,6 +48,9 @@ const HeroSection = () => {
 
             {/* Main Heading */}
             <h1 className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-4 md:mb-6 leading-tight">
+              <span className="block text-base sm:text-lg md:text-xl font-semibold text-white/90 mb-3">
+                Dental Clinic & Implant Center in Sanpada, Navi Mumbai
+              </span>
               Your Smile,{" "}
               <span className="text-cyan-400">Our Priority</span>
             </h1>

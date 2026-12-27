@@ -1,3 +1,4 @@
+import { Link } from "wouter";
 import { featuredServices } from "@/lib/data";
 import { 
   Stethoscope, 
@@ -30,29 +31,24 @@ interface ServiceCardProps {
   service: {
     id: number;
     title: string;
+    slug: string;
     icon: string;
     image: string;
   };
 }
 
 const ServiceCard = ({ service }: ServiceCardProps) => {
-  const scrollToAppointment = () => {
-    const appointmentSection = document.getElementById("book-appointment");
-    if (appointmentSection) {
-      appointmentSection.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
-    <div
-      className="group relative bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 cursor-pointer"
-      onClick={scrollToAppointment}
+    <Link
+      href={`/services/${service.slug}/`}
+      className="group relative block bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300"
     >
       {/* Image */}
       <div className="relative h-40 md:h-48 overflow-hidden">
         <img
           src={service.image}
           alt={service.title}
+          loading="lazy"
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           onError={(e) => {
             e.currentTarget.src = "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&h=300&q=80";
@@ -77,7 +73,7 @@ const ServiceCard = ({ service }: ServiceCardProps) => {
           <ArrowRight className="h-4 w-4 ml-1" />
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 
@@ -120,6 +116,12 @@ const ServicesSection = () => {
           {featuredServices.map((service) => (
             <ServiceCard key={service.id} service={service} />
           ))}
+        </div>
+
+        <div className="text-center mt-8 md:mt-12">
+          <Link href="/services/" className="inline-flex items-center text-primary font-semibold hover:underline">
+            View all dental & medical services <ArrowRight className="h-4 w-4 ml-1" />
+          </Link>
         </div>
       </div>
     </section>

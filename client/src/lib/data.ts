@@ -94,16 +94,16 @@ export const trustIndicators = [
 
 // Featured services (simplified for homepage display)
 export const featuredServices = [
-  { id: 1, title: "Dental Implants", icon: "tooth", image: "/images/services/dental-implants.jpg" },
-  { id: 2, title: "Root Canal", icon: "tooth", image: "/images/services/root-canal.jpg" },
-  { id: 3, title: "Teeth Whitening", icon: "sparkles", image: "/images/services/aesthetic-dentistry.jpg" },
-  { id: 4, title: "Braces & Aligners", icon: "smile", image: "/images/services/orthodontics.jpg" },
-  { id: 5, title: "Kids Dentistry", icon: "baby", image: "/images/services/pediatric-dentistry.jpg" },
-  { id: 6, title: "General Checkup", icon: "stethoscope", image: "/images/services/general-dentistry.jpg" },
-  { id: 7, title: "Airway Dentistry", icon: "wind", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
-  { id: 8, title: "Physiotherapy", icon: "activity", image: "https://images.unsplash.com/photo-1519824145371-296894a0daa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
-  { id: 9, title: "Dietician", icon: "apple", image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
-  { id: 10, title: "Laser Dentistry", icon: "zap", image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
+  { id: 1, title: "Dental Implants", slug: "dental-implants", icon: "tooth", image: "/images/services/dental-implants.jpg" },
+  { id: 2, title: "Root Canal", slug: "root-canal-treatment", icon: "tooth", image: "/images/services/root-canal.jpg" },
+  { id: 3, title: "Teeth Whitening", slug: "aesthetic-dentistry", icon: "sparkles", image: "/images/services/aesthetic-dentistry.jpg" },
+  { id: 4, title: "Braces & Aligners", slug: "orthodontics", icon: "smile", image: "/images/services/orthodontics.jpg" },
+  { id: 5, title: "Kids Dentistry", slug: "pediatric-dentistry", icon: "baby", image: "/images/services/pediatric-dentistry.jpg" },
+  { id: 6, title: "General Checkup", slug: "general-dentistry", icon: "stethoscope", image: "/images/services/general-dentistry.jpg" },
+  { id: 7, title: "Airway Dentistry", slug: "airway-dentistry", icon: "wind", image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
+  { id: 8, title: "Physiotherapy", slug: "physiotherapy", icon: "activity", image: "https://images.unsplash.com/photo-1519824145371-296894a0daa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
+  { id: 9, title: "Dietician", slug: "dietician-nutrition-counseling", icon: "apple", image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
+  { id: 10, title: "Laser Dentistry", slug: "laser-dentistry", icon: "zap", image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" },
 ];
 
 // Services data
@@ -111,7 +111,10 @@ export const services = [
   {
     id: 1,
     title: "Diabetes Management",
-    description: "The Diabetes Management services at EKDANT MULTI SPECIALITY AND IMPLANT CENTER includes diagnosis & monitoring, medication management, diet & nutrition guidance, lifestyle modification, complication prevention, patient education, and regular follow-ups.",
+    slug: "diabetes-management",
+    seoTitle: "Diabetes Management",
+    seoDescription: "Diabetes care in Sanpada, Navi Mumbai: blood sugar testing, medication plans, diet guidance and regular follow-ups at Ekdant Multi Speciality.",
+    description: "Our diabetes management services include diagnosis & monitoring, medication management, diet & nutrition guidance, lifestyle modification, complication prevention, patient education, and regular follow-ups.",
     image: "/images/services/glucometer.jpg",
     detailedDescription: {
       sections: [
@@ -136,7 +139,7 @@ export const services = [
         {
           title: "Our Approach",
           content: [
-            "At EKDANT MULTI SPECIALITY AND IMPLANT CENTER, our experienced medical team provides compassionate care to help you effectively manage diabetes and maintain optimal health. We take a holistic approach to diabetes management, considering all aspects of your health and lifestyle to create a personalized treatment plan."
+            "At Ekdant Multi Speciality and Implant Center, our experienced medical team provides compassionate care to help you effectively manage diabetes and maintain optimal health. We take a holistic approach to diabetes management, considering all aspects of your health and lifestyle to create a personalized treatment plan."
           ]
         },
         {
@@ -162,6 +165,9 @@ export const services = [
   {
     id: 2,
     title: "Hypertension Management",
+    slug: "hypertension-management",
+    seoTitle: "Hypertension Management",
+    seoDescription: "High blood pressure treatment in Sanpada, Navi Mumbai: monitoring, medication and lifestyle guidance to help prevent complications.",
     description: "Comprehensive high blood pressure management through medication, lifestyle changes, regular monitoring, and preventive care.",
     image: "/images/services/hypertension.jpg",
     detailedDescription: {
@@ -207,8 +213,11 @@ export const services = [
   {
     id: 3,
     title: "General Medical Consultation",
+    slug: "general-medical-consultation",
+    seoTitle: "General Medical Consultation",
+    seoDescription: "See a doctor in Sanpada, Navi Mumbai for a general medical consultation: examination, diagnosis, treatment planning and preventive care at Ekdant.",
     description: "Comprehensive medical evaluations, diagnosis, and treatment planning for various health conditions, focused on overall wellness and preventive care.",
-    image: "/images/services/general-medicine.png",
+    image: "",
     detailedDescription: {
       sections: [
         {
@@ -251,8 +260,11 @@ export const services = [
   {
     id: 11,
     title: "Geriatric Health Care",
+    slug: "geriatric-health-care",
+    seoTitle: "Geriatric Care",
+    seoDescription: "Health care for older adults in Sanpada, Navi Mumbai: full assessments, management of chronic conditions and preventive care at Ekdant.",
     description: "Specialized medical care tailored to the unique health needs of older adults, focusing on improving quality of life and maintaining independence.",
-    image: "/images/services/general-medicine.png",
+    image: "",
     detailedDescription: {
       sections: [
         {
@@ -294,8 +306,11 @@ export const services = [
   {
     id: 4,
     title: "Personalized Medical Care Recommendations",
+    slug: "personalized-medical-care",
+    seoTitle: "Personalized Medical Care",
+    seoDescription: "Medical care recommendations based on your health profile, lifestyle and history, from the team at Ekdant in Sanpada, Navi Mumbai.",
     description: "Tailored healthcare recommendations based on your unique health profile, lifestyle, and medical history for optimal health outcomes.",
-    image: "/images/services/personalized-medical.png",
+    image: "",
     detailedDescription: {
       sections: [
         {
@@ -341,6 +356,9 @@ export const services = [
   {
     id: 5,
     title: "General Dentistry",
+    slug: "general-dentistry",
+    seoTitle: "General Dentistry",
+    seoDescription: "Dental check-ups, cleaning, fillings and preventive care in Sanpada, Navi Mumbai. See what general dentistry covers and book a visit at Ekdant.",
     description: "Comprehensive dental exams, cleanings, fillings, and preventive care to maintain your oral health.",
     image: "/images/services/general-dentistry.jpg",
     detailedDescription: {
@@ -383,6 +401,9 @@ export const services = [
   {
     id: 6,
     title: "Aesthetic Dentistry",
+    slug: "aesthetic-dentistry",
+    seoTitle: "Aesthetic Dentistry",
+    seoDescription: "Teeth whitening, veneers, bonding and smile makeovers in Sanpada, Navi Mumbai. Learn about cosmetic dental treatment options at Ekdant.",
     description: "Teeth whitening, veneers, bonding, and smile makeovers to enhance the appearance of your smile.",
     image: "/images/services/aesthetic-dentistry.jpg",
     detailedDescription: {
@@ -428,6 +449,9 @@ export const services = [
   {
     id: 7,
     title: "Restorative and Root Canal Treatment",
+    slug: "root-canal-treatment",
+    seoTitle: "Root Canal Treatment",
+    seoDescription: "Root canal treatment, fillings, crowns, bridges and dentures in Sanpada, Navi Mumbai. Relieve tooth pain and save your natural teeth at Ekdant.",
     description: "Expert restorative dental work like fillings, crowns, bridges, implants, and dentures. Root canal procedures to treat infected pulp, saving your natural teeth while relieving pain.",
     image: "/images/services/root-canal.jpg",
     detailedDescription: {
@@ -469,6 +493,9 @@ export const services = [
   {
     id: 8,
     title: "Dental Implants",
+    slug: "dental-implants",
+    seoTitle: "Dental Implants",
+    seoDescription: "Replace missing teeth with dental implants in Sanpada, Navi Mumbai. Learn about the procedure, healing time and benefits, and book at Ekdant.",
     description: "Permanent tooth replacement solutions that look, feel and function like natural teeth for a complete smile.",
     image: "/images/services/dental-implants.jpg",
     detailedDescription: {
@@ -513,6 +540,9 @@ export const services = [
   {
     id: 9,
     title: "Orthodontics",
+    slug: "orthodontics",
+    seoTitle: "Braces & Aligners",
+    seoDescription: "Braces and clear aligners in Sanpada, Navi Mumbai, to straighten teeth and correct bite problems. See how orthodontic treatment works at Ekdant.",
     description: "Braces, aligners, and other orthodontic treatments to straighten teeth and correct bite problems.",
     image: "/images/services/orthodontics.jpg",
     detailedDescription: {
@@ -548,6 +578,9 @@ export const services = [
   {
     id: 10,
     title: "Pediatric Dentistry",
+    slug: "pediatric-dentistry",
+    seoTitle: "Kids Dentist",
+    seoDescription: "Gentle dental care for children in Sanpada, Navi Mumbai: check-ups, cleaning, fluoride, sealants and treatment for tooth decay at Ekdant.",
     description: "Gentle and friendly dental care specifically designed for children to build good oral health habits early.",
     image: "/images/services/pediatric-dentistry.jpg",
     detailedDescription: {
@@ -595,6 +628,9 @@ export const services = [
   {
     id: 12,
     title: "Airway Dentistry",
+    slug: "airway-dentistry",
+    seoTitle: "Airway Dentistry",
+    seoDescription: "Treatment for snoring, sleep apnea and breathing-related dental issues in Sanpada, Navi Mumbai, including custom oral appliances, at Ekdant.",
     description: "Specialized treatment for sleep apnea, snoring, and breathing-related dental issues. We address airway obstruction through oral appliances and comprehensive airway management.",
     image: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
     detailedDescription: {
@@ -641,6 +677,9 @@ export const services = [
   {
     id: 13,
     title: "Physiotherapy",
+    slug: "physiotherapy",
+    seoTitle: "Physiotherapy",
+    seoDescription: "Physiotherapy in Sanpada, Navi Mumbai for back and neck pain, joint problems, sports injuries and recovery after surgery, at Ekdant.",
     description: "Comprehensive physiotherapy services including pain management, rehabilitation, and movement therapy to restore function and improve quality of life.",
     image: "https://images.unsplash.com/photo-1519824145371-296894a0daa9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
     detailedDescription: {
@@ -690,6 +729,9 @@ export const services = [
   {
     id: 14,
     title: "Dietician & Nutrition Counseling",
+    slug: "dietician-nutrition-counseling",
+    seoTitle: "Dietician & Nutrition",
+    seoDescription: "Personal diet plans in Sanpada, Navi Mumbai for diabetes, blood pressure, weight management and general health, from the dietician at Ekdant.",
     description: "Expert nutritional guidance and personalized diet plans to support your overall health, manage chronic conditions, and achieve your wellness goals.",
     image: "https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
     detailedDescription: {
@@ -738,6 +780,9 @@ export const services = [
   {
     id: 15,
     title: "Laser Dentistry",
+    slug: "laser-dentistry",
+    seoTitle: "Laser Dentistry",
+    seoDescription: "Laser dental treatment in Sanpada, Navi Mumbai for gums, cavities, whitening and tongue-tie. Learn about the benefits and book at Ekdant.",
     description: "Advanced laser technology for precise, minimally invasive dental treatments with faster healing, less discomfort, and improved outcomes.",
     image: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
     detailedDescription: {

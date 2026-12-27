@@ -64,7 +64,8 @@ const DoctorShowcase = () => {
                 <div className="w-48 h-48 md:w-64 md:h-64 rounded-2xl overflow-hidden border-4 border-white shadow-lg">
                   <img
                     src={leadDoctor.image}
-                    alt={leadDoctor.name}
+                    alt={`${leadDoctor.name}, prosthodontist and implantologist in Navi Mumbai`}
+                    loading="lazy"
                     className="w-full h-full object-cover"
                     onError={(e) => {
                       e.currentTarget.src = "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&h=400&q=80";
@@ -173,6 +174,7 @@ const DoctorCard = ({ doctor }: DoctorCardProps) => {
           <img
             src={doctor.image}
             alt={doctor.name}
+            loading="lazy"
             className="w-full h-full object-cover"
           />
         ) : (

@@ -6,6 +6,7 @@ import { Progress } from '@/components/ui/progress';
 import { Heart, Brain, Smile, MessageSquare, Headphones, Info, Film, ArrowLeft, CheckCircle } from 'lucide-react';
 import { Separator } from '@/components/ui/separator';
 import { Link } from 'wouter';
+import SectionLink from '@/components/shared/SectionLink';
 
 const DentalAnxietyResourcesPage = () => {
   const [anxietyScore, setAnxietyScore] = useState<number | null>(null);
@@ -293,7 +294,7 @@ const DentalAnxietyResourcesPage = () => {
                         {anxietyScore && anxietyScore >= 60 && (
                           <li className="flex items-start">
                             <CheckCircle className="h-5 w-5 text-green-500 mr-2 mt-0.5" />
-                            <span>Consider mentioning your anxiety score when <Link href="#appointment" className="text-primary hover:underline">booking your appointment</Link> so we can provide additional support.</span>
+                            <span>Consider mentioning your anxiety score when <SectionLink section="book-appointment" className="text-primary hover:underline">booking your appointment</SectionLink> so we can provide additional support.</span>
                           </li>
                         )}
                       </ul>
@@ -309,7 +310,7 @@ const DentalAnxietyResourcesPage = () => {
           </TabsContent>
 
           {/* Coping Techniques Tab */}
-          <TabsContent value="techniques">
+          <TabsContent value="techniques" forceMount className="data-[state=inactive]:hidden">
             <Card>
               <CardHeader>
                 <CardTitle>Dental Anxiety Coping Techniques</CardTitle>
@@ -373,6 +374,7 @@ const DentalAnxietyResourcesPage = () => {
                   <div className="bg-white p-4 rounded-md">
                     <audio
                       controls
+                      preload="none"
                       className="w-full"
                       src="https://cdn.freesound.org/previews/531/531942_11470196-lq.mp3"
                     >
@@ -388,7 +390,7 @@ const DentalAnxietyResourcesPage = () => {
           </TabsContent>
 
           {/* Communication Tab */}
-          <TabsContent value="communication">
+          <TabsContent value="communication" forceMount className="data-[state=inactive]:hidden">
             <Card>
               <CardHeader>
                 <CardTitle>Communicating With Your Dental Team</CardTitle>

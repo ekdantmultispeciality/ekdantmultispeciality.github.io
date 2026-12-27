@@ -40,7 +40,8 @@ const BlogPage = () => {
     return date.toLocaleDateString('en-IN', { 
       day: 'numeric', 
       month: 'long', 
-      year: 'numeric' 
+      year: 'numeric',
+      timeZone: 'UTC'
     });
   };
 
@@ -105,7 +106,7 @@ const BlogPage = () => {
                         </Badge>
                       </div>
                       <CardTitle className="line-clamp-2 hover:text-primary transition-colors">
-                        <Link href={`/blog/${post.slug}`}>
+                        <Link href={`/blog/${post.slug}/`}>
                           {post.title}
                         </Link>
                       </CardTitle>
@@ -120,7 +121,7 @@ const BlogPage = () => {
                     <CardFooter className="flex-none border-t pt-4">
                       <div className="flex justify-between items-center w-full">
                         <span className="text-sm text-gray-500">By {post.authorName}</span>
-                        <Link href={`/blog/${post.slug}`} className="text-primary hover:underline font-medium text-sm">
+                        <Link href={`/blog/${post.slug}/`} className="text-primary hover:underline font-medium text-sm">
                           Read More
                         </Link>
                       </div>

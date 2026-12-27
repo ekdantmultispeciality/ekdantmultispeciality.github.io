@@ -23,6 +23,7 @@ const GoogleReviewCard = ({ review }: GoogleReviewCardProps) => {
           <img
             src={review.profileImage}
             alt={review.name}
+            loading="lazy"
             className="w-full h-full object-cover"
             onError={(e) => {
               e.currentTarget.src = `https://ui-avatars.com/api/?name=${encodeURIComponent(review.name)}&background=random`;

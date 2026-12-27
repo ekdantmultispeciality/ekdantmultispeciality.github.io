@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { z } from "zod";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -21,6 +21,10 @@ type FormValues = z.infer<typeof formSchema>;
 const AppointmentForm = () => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // Set in the browser, because the page HTML is written at build time
+  const [minDate, setMinDate] = useState<string>();
+  useEffect(() => setMinDate(new Date().toISOString().split("T")[0]), []);
 
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
@@ -133,7 +137,7 @@ const AppointmentForm = () => {
                     type="date" 
                     {...field} 
                     className={inputClass}
-                    min={new Date().toISOString().split('T')[0]}
+                    min={minDate}
                   />
                 </FormControl>
                 <FormMessage className="text-xs" />

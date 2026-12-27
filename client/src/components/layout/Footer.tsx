@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import SectionLink from "@/components/shared/SectionLink";
 import { FaFacebookF, FaTwitter, FaInstagram, FaYoutube, FaMapMarkerAlt, FaPhoneAlt, FaEnvelope, FaClock } from "react-icons/fa";
 
 const Footer = () => {
@@ -38,6 +39,7 @@ const Footer = () => {
                 href="https://www.instagram.com/ekdantmultispecialitysanpada"
                 target="_blank" 
                 rel="noopener noreferrer" 
+                aria-label="Ekdant on Instagram"
                 className="text-white hover:text-primary transition duration-300 text-lg md:text-xl cursor-pointer"
                 onClick={(e) => {
                   // Try to handle mobile app deep linking
@@ -70,34 +72,34 @@ const Footer = () => {
             </h3>
             <ul className="space-y-2 md:space-y-3">
               <li>
-                <Link href="/#home" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="home" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Home
-                </Link>
+                </SectionLink>
               </li>
               <li>
-                <Link href="/#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Services
-                </Link>
+                </SectionLink>
               </li>
               <li>
-                <Link href="/#about" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="doctors" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   About Us
-                </Link>
+                </SectionLink>
               </li>
               <li>
-                <Link href="/#testimonials" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="testimonials" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Testimonials
-                </Link>
+                </SectionLink>
               </li>
               <li>
-                <Link href="/#contact" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="book-appointment" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Contact
-                </Link>
+                </SectionLink>
               </li>
               <li>
-                <Link href="/#book-appointment" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <SectionLink section="book-appointment" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Book Appointment
-                </Link>
+                </SectionLink>
               </li>
             </ul>
           </div>
@@ -108,24 +110,24 @@ const Footer = () => {
             </h3>
             <ul className="space-y-2 md:space-y-3">
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/diabetes-management/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Diabetes Management
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/hypertension-management/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Hypertension Management
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/general-medical-consultation/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   General Medical Consultation
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/personalized-medical-care/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Personalized Medical Care
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -136,34 +138,34 @@ const Footer = () => {
             </h3>
             <ul className="space-y-2 md:space-y-3">
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/general-dentistry/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   General Dentistry
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/aesthetic-dentistry/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Aesthetic Dentistry
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/root-canal-treatment/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Restorative and Root Canal Treatment
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/dental-implants/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Dental Implants
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/orthodontics/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Orthodontics
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#services" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
+                <Link href="/services/pediatric-dentistry/" className="text-gray-400 hover:text-primary transition duration-300 text-sm md:text-base">
                   Pediatric Dentistry
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -182,8 +184,8 @@ const Footer = () => {
               <li className="flex items-center">
                 <FaPhoneAlt className="mr-2 md:mr-3 text-primary text-base md:text-lg flex-shrink-0" />
                 <div className="text-gray-400 text-sm md:text-base">
-                  <p>+91 79001 39417</p>
-                  <p>022-31439081</p>
+                  <p><a href="tel:+917900139417" className="hover:text-primary">+91 79001 39417</a></p>
+                  <p><a href="tel:+912231439081" className="hover:text-primary">022-31439081</a></p>
                 </div>
               </li>
               <li className="flex items-center">
@@ -203,7 +205,7 @@ const Footer = () => {
 
         <div className="border-t border-gray-800 pt-6 md:pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-gray-500 text-xs md:text-sm mb-4 md:mb-0 text-center md:text-left">
+            <p suppressHydrationWarning className="text-gray-500 text-xs md:text-sm mb-4 md:mb-0 text-center md:text-left">
               &copy; {new Date().getFullYear()} Ekdant Multi Speciality and Implant Center. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center md:justify-end gap-4 md:space-x-6">

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import SectionLink from "@/components/shared/SectionLink";
 import { X, Menu } from "lucide-react";
 
 const Header = () => {
@@ -14,15 +15,6 @@ const Header = () => {
     setIsMobileMenuOpen(false);
   };
 
-  // Function to scroll to section by ID
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      closeMobileMenu();
-    }
-  };
-
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -33,7 +25,7 @@ const Header = () => {
             <div className="relative h-12 w-12 sm:h-16 sm:w-16 md:h-24 md:w-24 lg:h-28 lg:w-28 flex items-center justify-center bg-white rounded-md flex-shrink-0">
               <img 
                 src="/images/brand/logo-ekdant-new.jpg" 
-                alt="Ekdant Logo" 
+                alt="Ekdant logo" 
                 className="h-10 w-10 sm:h-14 sm:w-14 md:h-20 md:w-20 lg:h-24 lg:w-24 object-contain" 
               />
             </div>
@@ -65,47 +57,50 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center space-x-4 lg:space-x-6">
-            <a 
-              onClick={() => scrollToSection('home')} 
+            <SectionLink
+              section="home"
+              onClick={closeMobileMenu}
               className="font-medium text-sm lg:text-base text-primary hover:text-secondary transition duration-300 cursor-pointer"
             >
               Home
-            </a>
-            <a 
-              onClick={() => scrollToSection('services')} 
+            </SectionLink>
+            <SectionLink
+              section="services"
+              onClick={closeMobileMenu}
               className="font-medium text-sm lg:text-base text-gray-600 hover:text-primary transition duration-300 cursor-pointer"
             >
               Services
-            </a>
-            <a 
-              onClick={() => scrollToSection('doctors')} 
+            </SectionLink>
+            <SectionLink
+              section="doctors"
+              onClick={closeMobileMenu}
               className="font-medium text-sm lg:text-base text-gray-600 hover:text-primary transition duration-300 cursor-pointer"
             >
               Our Doctors
-            </a>
-            <a 
-              onClick={() => scrollToSection('testimonials')} 
+            </SectionLink>
+            <SectionLink
+              section="testimonials"
+              onClick={closeMobileMenu}
               className="font-medium text-sm lg:text-base text-gray-600 hover:text-primary transition duration-300 cursor-pointer"
             >
               Testimonials
-            </a>
+            </SectionLink>
             <Link 
-              href="/dental-anxiety-resources" 
+              href="/dental-anxiety-resources/" 
               className="font-medium text-sm lg:text-base text-gray-600 hover:text-primary transition duration-300"
             >
               Anxiety Support
             </Link>
             <Link 
-              href="/blog" 
+              href="/blog/" 
               className="font-medium text-sm lg:text-base text-gray-600 hover:text-primary transition duration-300"
             >
               Health Tips
             </Link>
-            <Button 
-              className="bg-primary hover:bg-opacity-90 text-white font-semibold py-2 px-4 lg:py-3 lg:px-6 text-sm lg:text-base rounded-md transition duration-300 shadow-md"
-              onClick={() => scrollToSection('book-appointment')}
-            >
-              Book Appointment
+            <Button className="bg-primary hover:bg-opacity-90 text-white font-semibold py-2 px-4 lg:py-3 lg:px-6 text-sm lg:text-base rounded-md transition duration-300 shadow-md" asChild>
+              <SectionLink section="book-appointment" onClick={closeMobileMenu}>
+                Book Appointment
+              </SectionLink>
             </Button>
           </nav>
         </div>
@@ -123,7 +118,7 @@ const Header = () => {
             <Link href="/" onClick={closeMobileMenu} className="flex items-center">
               <img 
                 src="/images/brand/logo-ekdant-new.jpg" 
-                alt="Ekdant Logo" 
+                alt="Ekdant logo" 
                 className="h-12 w-12 object-contain" 
               />
               <span className="ml-3 font-heading font-semibold text-lg text-primary">Ekdant</span>
@@ -139,39 +134,43 @@ const Header = () => {
 
           {/* Menu items with large touch targets */}
           <nav className="flex-1 overflow-y-auto py-4">
-            <a 
-              onClick={() => scrollToSection('home')} 
+            <SectionLink
+              section="home"
+              onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-primary border-b border-gray-100 cursor-pointer active:bg-gray-50"
             >
               Home
-            </a>
-            <a 
-              onClick={() => scrollToSection('services')} 
+            </SectionLink>
+            <SectionLink
+              section="services"
+              onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-gray-700 hover:text-primary border-b border-gray-100 cursor-pointer active:bg-gray-50"
             >
               Our Services
-            </a>
-            <a 
-              onClick={() => scrollToSection('doctors')} 
+            </SectionLink>
+            <SectionLink
+              section="doctors"
+              onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-gray-700 hover:text-primary border-b border-gray-100 cursor-pointer active:bg-gray-50"
             >
               Our Doctors
-            </a>
-            <a 
-              onClick={() => scrollToSection('testimonials')} 
+            </SectionLink>
+            <SectionLink
+              section="testimonials"
+              onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-gray-700 hover:text-primary border-b border-gray-100 cursor-pointer active:bg-gray-50"
             >
               Testimonials
-            </a>
+            </SectionLink>
             <Link 
-              href="/dental-anxiety-resources"
+              href="/dental-anxiety-resources/"
               onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-gray-700 hover:text-primary border-b border-gray-100 active:bg-gray-50"
             >
               Anxiety Support
             </Link>
             <Link 
-              href="/blog"
+              href="/blog/"
               onClick={closeMobileMenu}
               className="flex items-center px-6 py-4 min-h-[56px] text-lg font-medium text-gray-700 hover:text-primary border-b border-gray-100 active:bg-gray-50"
             >
@@ -181,11 +180,10 @@ const Header = () => {
 
           {/* Bottom CTA */}
           <div className="p-4 border-t bg-gray-50 safe-area-bottom">
-            <Button 
-              className="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-4 text-lg rounded-lg shadow-lg"
-              onClick={() => scrollToSection('book-appointment')}
-            >
-              Book Appointment
+            <Button className="w-full bg-primary hover:bg-opacity-90 text-white font-bold py-4 text-lg rounded-lg shadow-lg" asChild>
+              <SectionLink section="book-appointment" onClick={closeMobileMenu}>
+                Book Appointment
+              </SectionLink>
             </Button>
           </div>
         </div>

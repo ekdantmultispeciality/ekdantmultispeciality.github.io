@@ -4,12 +4,14 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import NotFound from "@/pages/not-found";
 import HomePage from "@/pages/HomePage";
+import ServicesPage from "@/pages/ServicesPage";
+import ServicePage from "@/pages/ServicePage";
 import DentalAnxietyResourcesPage from "@/pages/DentalAnxietyResourcesPage";
 import BlogPage from "@/pages/BlogPage";
 import BlogPostPage from "@/pages/BlogPostPage";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
-import StructuredData from "@/components/layout/StructuredData";
+import Seo from "@/components/layout/Seo";
 import FloatingCTA from "@/components/mobile/FloatingCTA";
 import FloatingActions from "@/components/mobile/FloatingActions";
 
@@ -17,6 +19,8 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={HomePage} />
+      <Route path="/services" component={ServicesPage} />
+      <Route path="/services/:slug" component={ServicePage} />
       <Route path="/dental-anxiety-resources" component={DentalAnxietyResourcesPage} />
       <Route path="/blog" component={BlogPage} />
       <Route path="/blog/:slug" component={BlogPostPage} />
@@ -42,7 +46,7 @@ function App() {
       <FloatingActions />
       
       <Toaster />
-      <StructuredData />
+      <Seo />
     </QueryClientProvider>
   );
 }
